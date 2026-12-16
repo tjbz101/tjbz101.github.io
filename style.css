@@ -251,15 +251,15 @@ select:focus {
 .brand-row {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 .brand-row img {
-  height: 26px;
+  height: 28px;
   width: auto;
-  max-width: 90px;
+  max-width: 85px;
   object-fit: contain;
-  opacity: 0.88;
+  opacity: 0.9;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
@@ -288,13 +288,12 @@ select:focus {
   color: #555;
 }
 
-/* Mobile */
 @media (max-width: 900px) {
   .header-brands {
     flex-direction: column;
     gap: 14px;
   }
   .brand-row img {
-    height: 22px;
+    height: 24px;
   }
 }
