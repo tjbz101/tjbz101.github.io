@@ -238,3 +238,63 @@ select:focus {
     padding: 18px 14px !important;
   }
 }
+/* ===== Brand logos around headline ===== */
+.header-brands {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 28px 0 12px;
+  flex-wrap: wrap;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-row img {
+  height: 26px;
+  width: auto;
+  max-width: 90px;
+  object-fit: contain;
+  opacity: 0.88;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.brand-row img:hover {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.headline {
+  text-align: center;
+  min-width: 210px;
+}
+
+.headline h1 {
+  margin: 0 0 6px;
+}
+
+.headline h3 {
+  margin: 0 0 4px;
+}
+
+.est {
+  text-align: center;
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .header-brands {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .brand-row img {
+    height: 22px;
+  }
+}
